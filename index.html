@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Food Delivery Information Portal - fresh food delivered to your doorstep.">
+  <title>Food Delivery Information Portal | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Shared navigation bar -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html"><span>🍴</span> Food<span>Portal</span></a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <div class="nav-content">
+        <ul class="nav-links">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <label class="search-box"><span>⌕</span><input id="foodSearch" type="search" placeholder="Search food..."
+            aria-label="Search featured food"></label>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="container hero-content fade-in">
+        <p class="eyebrow">HOT &amp; FRESH AT YOUR DOORSTEP</p>
+        <h1>Delicious food, <span>delivered fast.</span></h1>
+        <p>Enjoy your favourite food at home.</p>
+        <a class="btn" href="#featured-food">Order Now <span>→</span></a>
+      </div>
+    </section>
+
+    <!-- JavaScript image slider -->
+    <section class="section slider-section container">
+      <div class="section-heading">
+        <p class="eyebrow">POPULAR PICKS</p>
+        <h2>Today's special offers</h2>
+      </div>
+      <div class="slider" aria-label="Food offers slideshow">
+        <div class="slides">
+          <article class="slide active"><img
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80"
+              alt="Fresh pizza">
+            <div>
+              <p>Weekend Treat</p>
+              <h3>Cheesy Pizza Feast</h3><a href="#featured-food">Explore menu</a>
+            </div>
+          </article>
+          <article class="slide"><img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80"
+              alt="Burger with fries">
+            <div>
+              <p>Special Combo</p>
+              <h3>Burger &amp; Fries</h3><a href="#featured-food">Explore menu</a>
+            </div>
+          </article>
+          <article class="slide"><img
+              src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=1200&q=80"
+              alt="Aromatic biryani">
+            <div>
+              <p>Indian Favourite</p>
+              <h3>Royal Biryani</h3><a href="#featured-food">Explore menu</a>
+            </div>
+          </article>
+        </div>
+        <button class="slider-btn previous" aria-label="Previous slide">‹</button><button class="slider-btn next"
+          aria-label="Next slide">›</button>
+        <div class="dots" aria-label="Choose slide"><button class="dot active" aria-label="Slide 1"></button><button
+            class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button></div>
+      </div>
+    </section>
+
+    <!-- Food cards filtered by the search box -->
+    <section id="featured-food" class="section light-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">TASTY CHOICES</p>
+          <h2>Featured food</h2>
+          <p>Choose your favourite meal.</p>
+        </div>
+        <div class="food-grid">
+          <article class="food-card fade-in" data-food="pizza"><img
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80"
+              alt="Pizza">
+            <div>
+              <h3>Pizza</h3>
+              <p>Fresh and cheesy.</p><span>From ₹199</span>
+            </div>
+          </article>
+          <article class="food-card fade-in" data-food="burger"><img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+              alt="Burger">
+            <div>
+              <h3>Burger</h3>
+              <p>Juicy and tasty.</p><span>From ₹149</span>
+            </div>
+          </article>
+          <article class="food-card fade-in" data-food="biryani"><img
+              src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80"
+              alt="Biryani">
+            <div>
+              <h3>Biryani</h3>
+              <p>Rich Indian flavour.</p><span>From ₹249</span>
+            </div>
+          </article>
+          <article class="food-card fade-in" data-food="pasta"><img
+              src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80"
+              alt="Pasta">
+            <div>
+              <h3>Pasta</h3>
+              <p>Simple and creamy.</p><span>From ₹189</span>
+            </div>
+          </article>
+          <article class="food-card fade-in" data-food="momos"><img
+              src="https://images.unsplash.com/photo-1626776876729-bab4369a5a7f?auto=format&fit=crop&w=600&q=80"
+              alt="Steamed momos">
+            <div>
+              <h3>Momos</h3>
+              <p>Served with chutney.</p><span>From ₹129</span>
+            </div>
+          </article>
+          <article class="food-card fade-in" data-food="dessert"><img
+              src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80"
+              alt="Chocolate dessert">
+            <div>
+              <h3>Dessert</h3>
+              <p>Sweet and delicious.</p><span>From ₹99</span>
+            </div>
+          </article>
+        </div>
+        <p id="noResults" class="no-results" hidden>No food items matched your search.</p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">OUR PROMISE</p>
+        <h2>Why choose us?</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><span>⚡</span>
+          <h3>Quick delivery</h3>
+          <p>Food delivered fast.</p>
+        </article>
+        <article class="feature"><span>🍽️</span>
+          <h3>Many choices</h3>
+          <p>Food for every mood.</p>
+        </article>
+        <article class="feature"><span>✓</span>
+          <h3>Easy ordering</h3>
+          <p>Order in a few clicks.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section reviews-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">HAPPY CUSTOMERS</p>
+          <h2>What people say</h2>
+        </div>
+        <div class="review-grid">
+          <blockquote>“Fast delivery and tasty food!”<footer>— Priya Sharma</footer>
+          </blockquote>
+          <blockquote>“Easy to use and helpful.”<footer>— Rahul Verma</footer>
+          </blockquote>
+          <blockquote>“Great food choices.”<footer>— Ananya Gupta</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="logo" href="index.html"><span>🍴</span> Food<span>Portal</span></a>
+        <p>Your friendly guide to delicious food and simple delivery.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3><a href="index.html">Home</a><a href="about.html">About Us</a><a
+          href="services.html">Services</a><a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>📍 skit college, jaipur</p>
+        <p>✉ sahilkh05an@gmail.com</p>
+        <p>☎ +91 7851875339</p>
+      </div>
+      <div>
+        <h3>Follow Us</h3>
+        <div class="social-links"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">◎</a><a
+            href="#" aria-label="Twitter">𝕏</a></div>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Food Delivery Information Portal. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

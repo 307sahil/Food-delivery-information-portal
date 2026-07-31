@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Food Delivery Information Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation"><a class="logo" href="index.html"><span>🍴</span>
+                Food<span>Portal</span></a><button class="menu-toggle" aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+            <div class="nav-content">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a class="active" href="contact.html">Contact</a></li>
+                </ul><label class="search-box"><span>⌕</span><input type="search" placeholder="Search food..."
+                        aria-label="Search food"></label>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+                <h1>Contact Us</h1>
+                <p>Have a question or suggestion? Send us a message.</p>
+            </div>
+        </section>
+        <section class="section container contact-layout">
+            <aside class="contact-details">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>Let's talk food</h2>
+                <p>Our friendly team is ready to help with your questions.</p>
+                <div><span>📍</span>
+                    <p><strong>Address</strong><br>skit college, jaipur</p>
+                </div>
+                <div><span>✉</span>
+                    <p><strong>Email</strong><br>sahilkh05an@gmail.com</p>
+                </div>
+                <div><span>☎</span>
+                    <p><strong>Phone</strong><br>+91 7851875339</p>
+                </div>
+            </aside>
+            <section class="contact-form-box">
+                <h2>Send a message</h2>
+                <form id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group"><label for="name">Full Name</label><input id="name" name="name"
+                                type="text" placeholder="Enter your name"><small class="error"></small></div>
+                        <div class="form-group"><label for="email">Email</label><input id="email" name="email"
+                                type="email" placeholder="Enter your email"><small class="error"></small></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label for="phone">Phone Number</label><input id="phone" name="phone"
+                                type="tel" placeholder="10-digit phone number"><small class="error"></small></div>
+                        <div class="form-group"><label for="address">Address</label><input id="address" name="address"
+                                type="text" placeholder="Enter your address"><small class="error"></small></div>
+                    </div>
+                    <div class="form-group"><label for="message">Message</label><textarea id="message" name="message"
+                            rows="5" placeholder="Write your message"></textarea><small class="error"></small></div>
+                    <button class="btn" type="submit">Submit Message</button>
+                    <p id="formSuccess" class="success-message" aria-live="polite"></p>
+                </form>
+            </section>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><a class="logo" href="index.html"><span>🍴</span> Food<span>Portal</span></a>
+                <p>Your friendly guide to delicious food and simple delivery.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3><a href="index.html">Home</a><a href="about.html">About Us</a><a
+                    href="services.html">Services</a><a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>📍 skit college , jaipur</p>
+                <p>✉ sahilkh05an@gmail.com</p>
+                <p>☎ +91 7851875339</p>
+            </div>
+            <div>
+                <h3>Follow Us</h3>
+                <div class="social-links"><a href="#">f</a><a href="#">◎</a><a href="#">𝕏</a></div>
+            </div>
+        </div>
+        <div class="copyright">© 2026 Food Delivery Information Portal. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
